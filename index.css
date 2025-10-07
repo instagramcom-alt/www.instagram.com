@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+html {
+
+    color-scheme: light;
+}
+
+body {
+    background-color: #ffffff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.main-box {
+
+    width: 350px;
+    border: 1px solid #dbdbdb;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #dbdbdb;
+    border-radius: 5px;
+    border-radius: #fbfbfb;
+    font-size: 14px;
+    transition: all 0.2s ease;
+
+}
+
+input:focus,
+input:hover {
+    outline: none;
+    transform: scale(1.03);
+
+}
+
+button {
+    background-color: #3897f0;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 100%;
+    cursor: pointer;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.line {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+
+}
+
+.divider p {
+    margin: 0 10px;
+    font-size: 14px;
+    color: #8e8e8e;
+}
+
+.login-with-facebook {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.fb-image {
+    width: 40px;
+    height: 40px;
+}
+
+.facebook-login {
+    color: #3e8dd6;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.forget-pass {
+    color: #3a91e4;
+    font-size: 15px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+.sbox p {
+    border: 1px solid #dbdbdb;
+    padding: 20px;
+    text-align: center;
+    width: 350px;
+}
+
+.sbox a {
+    color: #3897f0;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+}
+
+.insta-logo {
+    margin-bottom: 40px;
+}
+
+.fb-image {
+    filter: none;
+}
